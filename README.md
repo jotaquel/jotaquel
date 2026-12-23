@@ -3,7 +3,7 @@
 Desenvolvedor web full stack júnior, tecnólogo em Análise e Desenvolvimento de Sistemas (Gran Faculdade, 2025).
 Moro em Japeri – RJ e trabalho remoto.
 
-Criei, com apoio de IA, e mantenho em produção a plataforma do meu negócio de aulas online, que já atendeu **mais de 400 alunos
+Criei, com apoio de IA, e mantenho em produção a plataforma do meu negócio de aulas online, que já atendeu **mais de 600 alunos
 em 7 países**: login com Google, pagamentos por Pix e cartão, agenda, área do aluno, painel administrativo e
 agendamento automático pelo WhatsApp.
 
